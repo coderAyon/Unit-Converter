@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Unit Converter</string>
+    
+    <string-array name="country_list">
+        <item>Select</item>
+        <item>Meter</item>
+        <item>Kilometer</item>
+        <item>Centimeter</item>
+        <item>Millimeter</item>
+        <item>Foot</item>
+        <item>Inch</item>
+        <item>Yard</item>
+        <item>Mile</item>
+        <item>Gram</item>
+        <item>Kilogram</item>
+        <item>Liter</item>
+        <item>Milliliter</item>
+    </string-array>
+</resources>
